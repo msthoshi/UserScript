@@ -9,6 +9,8 @@ https://github.com/msthoshi/UserScript/raw/main/Kakuyomu.user.js
 
 https://github.com/msthoshi/UserScript/raw/main/Narou.user.js
 
+https://github.com/msthoshi/UserScript/raw/main/Nyaa_Link_Href_Replace.user.js
+
 https://github.com/msthoshi/UserScript/raw/main/Redirect_to_Image_from_Chevereto.user.js
 
 https://github.com/msthoshi/UserScript/raw/main/Redirect_to_Image_from_IMGPV.user.js
