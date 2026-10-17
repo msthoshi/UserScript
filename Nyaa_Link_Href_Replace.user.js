@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Nyaa Link Href Replace
 // @namespace    https://github.com/msthoshi/UserScript
-// @version      2025-10-17T12:30:00
+// @version      2026-10-17T12:39:00
 // @description  Nyaa Link Href Replace
 // @author       Yuyushiki
 // @homepageURL  https://github.com/msthoshi/UserScript
@@ -24,7 +24,7 @@
                 if (strSrc.indexOf('turboimg.net') >= 0){
                     strHref = strSrc.replace(/^https\:\/\/.+\/(\d+)_([^\/]+)\?ssl=1$/, 'https://www.turboimagehost.com/p/$1/$2.html');
                 } else if (strSrc.indexOf('imagehost.website') >= 0){
-                    strHref = strSrc.replace(/^https\:\/\/.+\/images\/([^\.]+)\.th\.([^\?]+)\?ssl=1$/, 'https://imagehost.website/images/$1.$2');
+                    strHref = strSrc.replace(/^https\:\/\/.+\/images\/(.+)\.th\.(.+)\?ssl=1$/, 'https://imagehost.website/images/$1.$2');
                 }
                 if (strHref) element.href = strHref;
             }
